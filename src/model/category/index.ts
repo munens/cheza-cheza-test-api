@@ -1,0 +1,1 @@
+export {CategoryParams} from './category-params';

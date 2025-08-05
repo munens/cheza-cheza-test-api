@@ -1,0 +1,1 @@
+export {GameType} from './game-type';
